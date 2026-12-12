@@ -2,218 +2,106 @@
 
 <img src="media/logo.png" alt="Battle Pet Utility logo" width="144">
 
-# Battle Pet Utility
+# <span style="color:#b512fc">B</span>attle <span style="color:#b512fc">P</span>et <span style="color:#b512fc">U</span>tility<span style="color:#b512fc">!</span>
 
-### A compact battle-pet HUD, loadout manager, and utility toolkit for World of Warcraft Retail
+### <span style="color:#e67e23">One compact frame for pet teams, loadouts, and zone progress</span>
 
 [![Release](https://img.shields.io/github/v/release/RGXMods/BattlePetUtility?style=for-the-badge&logo=github&color=b512fc)](https://github.com/RGXMods/BattlePetUtility/releases)
 [![WoW Retail](https://img.shields.io/badge/WoW-Retail-148eff?style=for-the-badge&logo=worldofwarcraft&logoColor=white)](https://worldofwarcraft.blizzard.com/)
+[![License](https://img.shields.io/github/license/RGXMods/BattlePetUtility?style=for-the-badge&color=2dc26b)](LICENSE)
 
 [![CurseForge](https://img.shields.io/badge/CurseForge-Download-f16436?style=flat-square&logo=curseforge&logoColor=white)](https://www.curseforge.com/wow/addons/BattlePetUtility)
-[![Discord](https://img.shields.io/badge/Discord-RealmGX-5865f2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/rgxmods)
+[![Discord](https://img.shields.io/badge/Discord-RealmGX-5865f2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/N7kdKAHVVF)
 
-**[Features](#features) | [Installation](#installation) | [Usage](#usage) | [Compatibility](#compatibility) | [Support](#support)**
+**[Features](#features) | [Installation](#installation) | [Commands](#commands) | [Compatibility](#compatibility) | [Support](#support)**
 
 </div>
 
 ---
 
-## Overview
+## <span style="color:#b512fc">What Is BPU?</span>
 
-**Battle Pet Utility (BPU)** keeps battle-pet team status, pet actions, zone
-progress, and loadouts in one compact, draggable frame. It is designed for
-normal pet collecting and battling without requiring several separate utility
-windows.
+**Battle Pet Utility** keeps battle-pet team status, pet actions, zone
+progress, and loadouts in one compact, draggable frame. It is built for normal
+pet collecting and battling without opening several separate utility windows.
 
 Battle Pet Utility is the current name of the addon formerly released as
 PetBuddy2. Current installs, saved variables, documentation, and support use
 the BattlePetUtility name.
 
-## Features
+## <span style="color:#b512fc">Features</span>
 
-### Team and Battle Controls
+| | Feature | What it provides |
+|---|---|---|
+| | **Team HUD** | All active battle-pet slots with health and experience bars |
+| | **Automatic team restore** | Saves the active team and restores it after login |
+| | **Drag and drop** | Moves pets between battle slots from the frame |
+| | **Ability controls** | Changes each active pet's selected abilities in place |
+| | **Native loadouts** | Account-wide teams with rename, overwrite, restore, and delete |
+| | **Quick actions** | Pet healing, bandages, currencies, stones, rewards, and supported consumables |
+| | **Stable-master healing** | Automatic pet healing through stable masters |
+| | **Zone Pet Tracker** | Zone completion, collected pets, and missing pets for supported zones |
+| | **Charm totals** | Aggregates supported pet charm items and currencies |
+| | **Presentation controls** | Scale, font, texture, opacity, visibility, and minimize options |
 
-- **Team HUD:** Displays all active battle-pet slots with health and experience
-  bars.
-- **Automatic team restore:** Saves the active team and restores it after
-  login.
-- **Drag and drop:** Moves pets between battle slots from the HUD.
-- **Ability controls:** Changes each active pet's selected abilities from the
-  frame.
-- **Battle-state handling:** Keeps the frame and controls synchronized when
-  entering and leaving pet battles.
+> Settings, frame position, visibility, and loadouts persist between sessions.
 
-### Loadouts
+## <span style="color:#b512fc">Commands</span>
 
-- **Native loadouts:** Saves account-wide teams with rename, overwrite,
-  restore, and delete actions.
+```text
+/bpu                  # Toggle the Battle Pet Utility frame
+/bpu help             # Show command help
+/bpu welcome          # Toggle the login welcome message
+/bpu version          # Print the installed addon version
+/bpu icon on | off    # Show or hide the minimap button
+```
 
-### Pet Utilities
+Right-click the frame or use the minimap button's right-click to open the
+options panel.
 
-- **Quick-action buttons:** Provides access to pet healing, bandages,
-  currencies, stones, rewards, and supported pet consumables.
-- **Stable-master healing:** Supports automatic pet healing through stable
-  masters.
-- **Companion resummoning:** Can resummon a companion after common state
-  transitions.
-- **Charm totals:** Aggregates supported pet charm items and currencies in the
-  HUD.
+## <span style="color:#b512fc">Compatibility and Requirements</span>
 
-### Zone Tracking and Interface
+- **Retail** — `120105`
+- [RGX-Framework](https://github.com/RGXMods/RGX-Framework) is required.
+- Twelve client locales ship with native text and English fallback.
 
-- **Zone Pet Tracker:** Shows zone completion, collected pets, and missing pets
-  for supported modern and legacy pet zones.
-- **Movable minimap button:** Left-click toggles the main frame, right-click
-  opens options, and dragging repositions the button.
-- **Configurable presentation:** Includes scale, font, texture, opacity,
-  visibility, and minimize controls.
-- **Persistent settings:** Saves frame position, visibility, loadouts, and
-  interface preferences between sessions.
+## <span style="color:#b512fc">Installation</span>
 
-## Compatibility
+1. Install BPU from [CurseForge](https://www.curseforge.com/wow/addons/BattlePetUtility) or [GitHub Releases](https://github.com/RGXMods/BattlePetUtility/releases).
+2. Install the required [RGX-Framework](https://github.com/RGXMods/RGX-Framework) dependency if your addon manager does not resolve it automatically.
+3. Launch Retail and enable both addons in the AddOns menu.
+4. Type `/bpu` to open the frame.
 
-Battle Pet Utility supports **World of Warcraft Retail**. The current interface
-value is maintained in [`BattlePetUtility.toc`](BattlePetUtility.toc), which is
-the source of truth as Retail clients update.
+## <span style="color:#b512fc">Configuration</span>
 
-### Requirements
+The options panel covers frame scale, font, texture, opacity, visibility, and
+minimize behavior. Loadouts are managed from the frame itself; each entry can
+be renamed, overwritten, restored, or deleted.
 
-- World of Warcraft Retail
-- [RGX-Framework](https://github.com/RGXMods/RGX-Framework) as a required addon
+- **Zone tracker:** enable it to see collected and missing pets for supported modern and legacy pet zones.
+- **Quick actions:** the frame exposes healing, bandages, currencies, stones, rewards, and supported consumables when they are available to your character.
 
-## Installation
+## <span style="color:#b512fc">Troubleshooting</span>
 
-### Addon Manager
+- **Frame is missing** — run `/bpu` and verify the addon is enabled for the current character.
+- **Minimap button is missing** — use `/bpu icon on`.
+- **Team did not restore** — the addon restores the last saved team after login; resave it from the frame.
+- **Pet actions are unavailable** — quick actions only appear when the item or currency is present.
 
-Install Battle Pet Utility from
-[CurseForge](https://www.curseforge.com/wow/addons/BattlePetUtility) or
-[GitHub Releases](https://github.com/RGXMods/BattlePetUtility/releases). Ensure
-your addon manager also installs the required RGX-Framework dependency.
+## <span style="color:#b512fc">Support</span>
 
-### Manual Installation
+- **Discord:** [RealmGX](https://discord.gg/N7kdKAHVVF)
+- **Issues and source:** [GitHub](https://github.com/RGXMods/BattlePetUtility)
+- **Development:** [GitLab](https://gitlab.dicematrix.cloud/rgxmods/warcraft/BattlePetUtility)
 
-1. Download Battle Pet Utility and RGX-Framework.
-2. Extract both addons into the Retail AddOns directory:
+## <span style="color:#b512fc">License</span>
 
-   ```text
-   World of Warcraft/_retail_/Interface/AddOns/
-   ```
-
-3. Confirm the folders are named `BattlePetUtility` and `RGX-Framework`.
-4. Restart WoW or run `/reload`, then enable both addons at character select.
-
-## Usage
-
-Type `/bpu` to toggle the Battle Pet Utility frame. Right-click the frame or
-the minimap button to open options, then enable the HUD sections and utilities
-you want to use.
-
-### Slash Commands
-
-| Command | Description |
-|---|---|
-| `/bpu` | Toggle the Battle Pet Utility frame |
-| `/bpu help` | Show command help |
-| `/bpu welcome` | Toggle the login welcome message |
-| `/bpu version` | Print the installed addon version |
-| `/bpu icon on` | Show the minimap button |
-| `/bpu icon off` | Hide the minimap button |
-
-`/pb` is also registered as a short alias.
-
-### Suggested First Setup
-
-1. Open the frame with `/bpu`.
-2. Open options and choose the HUD sections you want visible.
-3. Adjust scale, opacity, fonts, and textures for your UI.
-4. Save a loadout for the team you want to come back to.
-5. Enable zone tracking and utility buttons as needed.
-
-## Troubleshooting
-
-### The Frame Does Not Appear
-
-- Run `/bpu` and verify the addon is enabled for the current character.
-- Confirm both `BattlePetUtility` and `RGX-Framework` are installed.
-- Use `/bpu icon on` if only the minimap button is missing.
-- Run `/reload` after updating or changing addon load state.
-
-### Loadouts or Team Data Look Stale
-
-- Avoid changing secure pet actions during combat; deferred updates are applied
-  after combat ends.
-- Keep only one `BattlePetUtility` folder in the AddOns directory.
-
-### Zone Data Is Unexpected
-
-- Update the pet journal or change zones to refresh collection data.
-- Include the current zone when reporting a problem.
-
-## Localization
-
-Battle Pet Utility supports **12 WoW client locales** with full UI translation:
-
-| Locale | Language | Status |
-|--------|----------|--------|
-| enUS | English (US) | Complete |
-| deDE | German | Complete |
-| esES | Spanish (Spain) | Complete |
-| esMX | Spanish (Mexico) | Complete |
-| frFR | French | Complete |
-| itIT | Italian | Complete |
-| koKR | Korean | Complete |
-| ptBR | Portuguese (Brazil) | Complete |
-| ptPT | Portuguese (Portugal) | Complete |
-| ruRU | Russian | Complete |
-| zhCN | Chinese (Simplified) | Complete |
-| zhTW | Chinese (Traditional) | Complete |
-
-All user-visible strings—options, tooltips, dialogs, and messages—are
-translated for each supported locale. The addon automatically selects the
-correct language based on your WoW client locale.
-
-### For Translators
-
-To contribute a translation or fix an existing one, see the
-[localization guide](locales/README.md) in the `locales/` directory. Each
-locale file is self-contained and can be edited independently.
-
----
-
-## Documentation
--
-- [Release history](docs/CHANGES.md)
-- [Documentation index](docs/README.md)
-- [Roadmap](docs/ROADMAP.md)
-- [Release process](docs/RELEASING.md)
-- [Agent Directives](docs/AGENT-DIRECTIVES.md)
-
-## Support and Contributing
-
-- Use [GitHub Issues](https://github.com/RGXMods/BattlePetUtility/issues) for
-  reproducible bugs and user-facing feature requests.
-- Join the [RealmGX Discord](https://discord.gg/rgxmods) for setup help and
-  feedback.
-- Include reproduction steps, your Retail client version, and installed
-  optional addons in bug reports.
-
-Development is maintained in the
-[RGXMods GitLab repository](https://gitlab.dicematrix.cloud/rgxmods/warcraft/BattlePetUtility),
-the source of truth for code and CI/CD. Public packages and release notes are
-published through [RGXMods GitHub Releases](https://github.com/RGXMods/BattlePetUtility/releases).
-
-Personal support for the author is available through
-[GitHub Sponsors](https://github.com/sponsors/donniedice) and
-[Buy Me a Coffee](https://buymeacoffee.com/donniedice).
+See [`LICENSE`](LICENSE).
 
 ---
 
 <div align="center">
 
-**Made by [DonnieDice](https://github.com/donniedice) for the [RealmGX](https://realmgx.com) community.**
-
-_Your pets deserve a better HUD._
-
-<img src="media/kiwi.gif" alt="RealmGX Kiwi" width="80">
+**Part of the [RealmGX](https://realmgx.com) community project.**
 
 </div>
